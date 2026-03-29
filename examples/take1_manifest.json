@@ -1,0 +1,53 @@
+﻿[
+  {
+    "path": "../take1/take1/take1_noFingers_shallow11_scale_local.bvh",
+    "weight": 1.0,
+    "root_joint": "b_root",
+    "controlled_joints": [
+      "b_spine0",
+      "b_spine1",
+      "b_spine2",
+      "b_spine3",
+      "b_neck0",
+      "b_head",
+      "b_r_shoulder",
+      "b_r_arm",
+      "b_r_forearm",
+      "b_l_shoulder",
+      "b_l_arm",
+      "b_l_forearm",
+      "b_r_upleg",
+      "b_r_leg",
+      "b_r_foot",
+      "b_l_upleg",
+      "b_l_leg",
+      "b_l_foot"
+    ]
+  },
+  {
+    "path": "../take1/take1/take1_noFingers_deep4_scale_local.bvh",
+    "weight": 1.0,
+    "root_joint": "b_root",
+    "controlled_joints": [
+      "b_spine0",
+      "b_spine1",
+      "b_spine2",
+      "b_spine3",
+      "b_neck0",
+      "b_head",
+      "b_r_shoulder",
+      "b_r_arm",
+      "b_r_forearm",
+      "b_l_shoulder",
+      "b_l_arm",
+      "b_l_forearm",
+      "b_r_upleg",
+      "b_r_leg",
+      "b_r_foot",
+      "b_l_upleg",
+      "b_l_leg",
+      "b_l_foot"
+    ]
+  }
+]
+

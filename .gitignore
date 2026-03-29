@@ -103,3 +103,10 @@ ENV/
 *.un~
 
 MANIFEST
+
+# bvh files
+*.bvh
+/**/*.bvh
+
+# output files
+output/
